@@ -10,7 +10,10 @@ image = "https://s3.us-west-2.amazonaws.com/multer.com/content/posts/2026/202606
 +++
 
 I hope you enjoyed Gabe and Laini's wedding post, I tried to focus on them and
-share just enough moments to capture a truly fantastic experience. There are so many more photos I could share, but I'll leave that to the happy couple themselves. I'll just share one more post focused on our family and friends, who helped make it a very special day.
+share just enough moments to capture a truly fantastic experience. There are
+so many more photos I could share, but I'll leave that to the happy couple
+themselves. I'll just share one more post focused on our family and friends,
+who helped make it a very special day.
 
 ![02](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/2026/20260628_wedding2/02.jpg)
 ![03](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/2026/20260628_wedding2/03.jpg)
