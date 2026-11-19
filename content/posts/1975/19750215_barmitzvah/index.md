@@ -85,17 +85,16 @@ but I can make out Lee, Andy, Beth, and Mindy.
 ![22](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvah/22.jpg)
 ![23](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvah/23.jpg)
 
-Here's a bunch of people from the Multer family including Abe, Bert, Dorothy,
-Carrie, Edith, Albert, Shirley, Alfred's wife, and Sadie.
+Here's a bunch of people from the Multer family including Abe, Bert, Edith, Albert, Shirley, Dorothy, Carrie, Alfred's wife Helen, and Sadie.
 
 ![24](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvah/24.jpg)
 
-Another table filled with people from the Zelmanow side of the family including
-Gert and Harry.
+Another table with people from the Zelmanow side of the family including
+Harry, Gert, 4 friends, Harriet and Albert, and more friends.
 
 ![25](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvah/25.jpg)
 
-A table full of Multer family including Carole, David,  Norman, Martin, Elsa,
+A table full of Multer family including Carole, David, Norman, Martin, Elsa,
 Bobby, and others.
 
 ![26](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvah/26.jpg)
@@ -104,12 +103,13 @@ A table full of my parent's friends and my uncle Jeff and aunt Eileen.
 
 ![27](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvah/27.jpg)
 
-A table of Zelmanow family including Peter, Dorothy, Edward, Philip, and more.
+A table of Zelmanow family including Lois, Susan, Alan, Philip, Steven,
+Edward, Dorothy, Peter, Barbara, Gary, and Joan.
 
 ![28](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvah/28.jpg)
 
-More cousins from the Multer family including Jonathan, Emily, Mina, Morris,
-and Tina.
+More cousins from the Multer family including Jonathan, Emily, Minna, Morris,
+Tina, and Lynda making an amazing face.
 
 ![29](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvah/29.jpg)
 
@@ -117,7 +117,8 @@ Even more friends of my parents.
 
 ![30](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvah/30.jpg)
 
-Even more family including Charles, Marsha, Joel, Elaine, and others.
+Even more family including Charles and Marcia, Joel and Elaine, and a bunch of
+friends.
 
 ![31](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvah/31.jpg)
 

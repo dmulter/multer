@@ -43,7 +43,6 @@ A few more posed shots and a few more table photos.
 ![24](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvahmisc/24.jpg)
 ![08](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvahmisc/08.jpg)
 ![12](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvahmisc/12.jpg)
-![26](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvahmisc/26.jpg)
 ![36](https://s3.us-west-2.amazonaws.com/multer.com/content/posts/1975/19750215_barmitzvahmisc/36.jpg)
 
 Time to hit the dance floor.
